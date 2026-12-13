@@ -1,0 +1,337 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Première ERA — Correction animée des questions 1 à 4</title><style>
+:root{--ink:#172b40;--muted:#526478;--blue:#1c5db1;--orange:#b85a12;--green:#08775b;--line:#dce4ec}*{box-sizing:border-box}body{margin:0;background:#f0f3f6;color:var(--ink);font-family:Arial,Helvetica,sans-serif;overflow:hidden}#stage{position:absolute;width:1440px;height:810px;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--scale,1));transform-origin:center;background:#fff;display:flex;flex-direction:column;padding:30px 45px 23px;gap:15px;overflow:hidden}header{flex:0 0 auto;padding:0 0 19px;border-bottom:1px solid #dfe5ec}.qnumber{font-size:21px;font-weight:700;color:var(--blue);margin-bottom:9px}h1{font-size:32px;line-height:1.2;letter-spacing:-.4px;margin:0;font-weight:700}#prompt{font-size:22px;line-height:1.32;margin:9px 0 0;color:#455569}#prompt:empty{display:none}.content{display:grid;grid-template-columns:510px minmax(0,1fr);gap:24px;flex:1;min-height:0;align-items:stretch}.content.final,.content.possum{grid-template-columns:565px minmax(0,1fr)}.solution{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:16px;min-height:0;padding:34px 12px 12px 0}.part{font-size:25px;font-weight:700;margin-bottom:4px;color:var(--ink)}.step{font-size:21px;line-height:1.25;max-width:100%}.label{font-size:20px;font-weight:600;color:#526478;margin-bottom:5px}.math{font-family:Cambria,'Times New Roman',serif;font-size:33px;line-height:1.18;font-variant-numeric:lining-nums;margin:3px 0;white-space:nowrap}.math sub{font-size:.64em}.result{display:inline-block;padding:0 6px;border:1.5px solid var(--green);border-radius:4px;color:var(--green);font-weight:700}.blue{color:var(--blue)}.orange{color:var(--orange)}.green{color:var(--green)}.conclusion{font-weight:600;font-size:22px;line-height:1.3;color:var(--green);margin-top:7px}.formula{font-size:36px;font-family:Cambria,'Times New Roman',serif;line-height:1.2;padding:8px 0 12px;border-bottom:1px solid #dfe5ec;white-space:nowrap;align-self:stretch}.figure{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;border-left:1px solid #e6ebf0;padding-left:19px}.figure svg{width:100%;height:100%;display:block;overflow:visible}.summary{width:100%;border-collapse:collapse;font-size:25px;line-height:1.18;font-variant-numeric:tabular-nums}.summary th,.summary td{border-bottom:1px solid #dce5ef;padding:14px 6px;text-align:center}.summary th{background:#f1f5fa;color:#455569;font-size:18px;font-weight:600}.summary td:last-child,.summary td:nth-last-child(2){font-weight:700}.summary td:first-child{color:var(--blue);font-weight:700}.method .solution{gap:12px;padding-top:18px}.method .math{font-size:32px}.method .formula{font-size:34px}.panelcalc .solution{gap:12px;padding-top:24px}.panelcalc .math{font-size:29px;line-height:1.15}.panelcalc .label{font-size:19px;margin-bottom:4px}.panelcalc .step{margin:0}.panelcalc .part{margin:0}.final .summary{font-size:23px}.final .summary th{font-size:16px}.final .summary td{padding:13px 5px}footer{flex:0 0 65px;display:flex;justify-content:center;align-items:flex-end;gap:14px;border-top:1px solid #e3e9ef}button{font:600 19px Arial,Helvetica,sans-serif;min-width:160px;padding:13px 24px;border:1px solid #cbd6e3;background:white;color:var(--ink);border-radius:7px;cursor:pointer}button.primary{background:var(--blue);border-color:var(--blue);color:#fff}button:disabled{opacity:.35;cursor:default}button:focus-visible{outline:3px solid #e8a037;outline-offset:3px}.sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}.step table{width:100%}.step:has(table){width:100%}
+.newstep{animation:appear .38s ease-out both}.newsvg{animation:appear .5s ease-out both}.draw{stroke-dasharray:1;stroke-dashoffset:0}.newsvg .draw{animation:draw .9s ease-out both}.newsvg .delay{animation-delay:.45s}.newsvg .late{animation-delay:.85s}.newsvg .drop{animation:drop .85s ease-in-out both}.newsvg .slide{animation:slide .8s ease-out both}.newsvg .rise{animation:rise .75s ease-out both;transform-box:fill-box;transform-origin:bottom}.newsvg .pulse{animation:pulse 1s ease-in-out 2}.newsvg .travel{animation:travel .9s ease-in-out both}.newsvg .move100{animation:move100 .85s ease-in-out both}@keyframes appear{from{opacity:0}to{opacity:1}}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes drop{from{transform:translateY(-28px)}to{transform:translateY(0)}}@keyframes slide{from{transform:translateX(-20px);opacity:.2}to{transform:translateX(0);opacity:1}}@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes pulse{50%{opacity:.35}}@keyframes travel{from{transform:translate(-140.3px,56.12px)}to{transform:translate(0,0)}}@keyframes move100{from{transform:translate(-23px,9.2px)}to{transform:translate(0,0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}svg text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}svg .t{fill:#172b40;font-size:19px;font-weight:600}svg .s{fill:#526478;font-size:15px}svg .tiny{fill:#526478;font-size:13px}svg .num{font-size:20px;font-weight:700}svg .big{font-size:26px;font-weight:700}svg .line{stroke:#65778a;stroke-width:1.4;fill:none}svg .dash{stroke:#8b9aac;stroke-width:1.4;stroke-dasharray:5 5;fill:none}svg .measure{stroke-width:2;fill:none}svg .bluefill{fill:#1c5db1}svg .orangefill{fill:#b85a12}svg .greenfill{fill:#08775b}svg .blueStroke{stroke:#1c5db1}svg .orangeStroke{stroke:#b85a12}svg .greenStroke{stroke:#08775b}svg .dim{stroke:#64748b;stroke-width:1.2;fill:none}svg .labelbox{fill:#fff;stroke:#dbe4ed;stroke-width:1}svg .wood{fill:url(#wood);stroke:#9b754e;stroke-width:1.2}svg .ghost{fill:#e2c6a5;fill-opacity:.18;stroke:#bca07f;stroke-dasharray:4 4;stroke-width:1.1}svg .outline{stroke:#334a5f;stroke-width:3;fill:none;stroke-linecap:round}svg .cardbox{fill:#f4f7fb;stroke:#dce5ef;stroke-width:1}svg .gap{fill:#e2f5ee;stroke:#08775b;stroke-width:1.1}
+/* Une projection sobre ; les cotes sont lisibles même au fond de la salle. */
+.method .solution{gap:10px;padding-top:22px}.method .math{font-size:30px;line-height:1.13;margin:2px 0}.method .part{font-size:25px;margin-bottom:8px}.method .step{margin:0}.method .step:last-child{padding-bottom:2px}.method .step:has(.result){border-top:1px solid #dfe5ec;padding-top:10px;width:100%}.panelcalc .solution{gap:9px;padding-top:22px}.panelcalc .math{font-size:29px;line-height:1.13;margin:2px 0}.panelcalc .label{font-size:20px;margin-top:8px}.panelcalc .step:has(.result){margin-bottom:5px}.method .figure,.panelcalc .figure{padding-left:12px}.method .newstep,.panelcalc .newstep{animation-duration:.42s;animation-delay:var(--reveal,0s)}
+svg .v4label{font-size:20px;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}svg .v4small{font-size:17px;font-weight:600;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}svg .v4caption{font-size:17px;font-weight:600;fill:#526478}svg .v4num{font-size:23px;font-weight:700;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}svg .v4dark{fill:#172b40}svg .v4blue{fill:#1c5db1}svg .v4orange{fill:#b85a12}svg .v4green{fill:#08775b}
+
+/* Ajouts Q4 : mêmes écrans, même échelle, démonstration répétée. */
+.content{position:relative}.method .solution{gap:9px;padding-top:20px}.method .math{font-size:31px;line-height:1.14;margin:3px 0}.method .step:last-child{padding-bottom:0}.method .step:has(.result){padding-top:12px}.method .part{margin-bottom:5px}.method .cross-trigger{display:inline;padding:0 1px;min-width:0;border:0;border-bottom:1.5px dashed currentColor;border-radius:0;background:transparent;color:var(--orange);font:inherit;line-height:inherit;cursor:pointer}.method .cross-trigger:hover,.method .cross-trigger:focus-visible{background:#fff1df}.method .available-result{font-weight:700;color:var(--ink)}
+#crossModal{position:absolute;z-index:5;inset:0 0 0 534px;background:#fff;border-left:1px solid #e6ebf0;padding-left:12px;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center;animation:appear .24s ease-out both}#crossModal[hidden]{display:none}#crossModal svg{width:100%;height:100%;display:block}#crossClose{position:absolute;z-index:2;right:9px;top:5px;min-width:0;width:38px;height:38px;padding:0;font:400 29px Arial;border:1px solid #dce4ec;border-radius:8px;color:#526478;background:white}#crossModal .cross-question{cursor:pointer;outline:none}#crossModal .cross-question:focus-visible rect{stroke:#1c5db1;stroke-width:3}#crossModal .cross-question:not([aria-disabled]):hover rect{fill:#fff0d9}#crossModal .cross-question:focus-visible{outline:none}#crossModal svg text{font-family:Arial,Helvetica,sans-serif}#crossModal svg .cross-math{font-family:Cambria,'Times New Roman',serif}
+
+/* Q4 : hiérarchie sobre, légendes courtes et écriture de cahier. */
+.method .solution{gap:9px;padding-top:16px}
+.method .part{font-size:26px;margin:0 0 4px}
+.method .label{font-size:18px;font-weight:600;margin:0 0 2px;color:#586b7d}
+.method .math{font-size:30px;line-height:1.10;margin:2px 0}
+.method .step:has(.result){border-top:0;padding:0}
+.method .question-focus{font-size:24px;color:#526478;margin-top:8px;line-height:1.3}
+.method .cross-trigger{border-bottom:1px dashed #b85a12}
+.method .cross-trigger:hover{background:#fff5e7}
+
+/* Même gabarit, taille stable, tableau et valeurs accessibles au clic. */
+.method .solution{gap:8px}.method .step:has(.label):not(:has(.math)){margin-bottom:-6px}.method .cross-trigger{padding:1px 3px;line-height:1.13}.general .solution{gap:19px;padding-top:24px}.general .math{font-size:32px}.general-result{display:inline-block;padding:6px 9px;border:1.5px solid #879db2;border-radius:4px}.general .part{font-size:26px}
+#crossModal .cross-question{cursor:pointer}#crossModal .cross-question:hover rect{fill:#eaf2ff;stroke:#1c5db1}#crossModal .cross-question:focus-visible rect{stroke:#1c5db1;stroke-width:3}
+</style></head><body><main id="stage"><header><div class="qnumber" id="qnum"></div><h1 id="title"></h1><p id="prompt"></p></header><section class="content" id="content"><article id="solution" class="solution"></article><article id="figure" class="figure"></article><aside id="crossModal" role="dialog" aria-label="Produit en croix" hidden><button id="crossClose" aria-label="Fermer le produit en croix">×</button><div id="crossGraphic" style="width:100%;height:100%"></div></aside></section><footer><button id="prev">← Retour</button><button id="next" class="primary">Suivant →</button></footer><span class="sr" id="status" aria-live="polite"></span></main><script>
+'use strict';
+const $=id=>document.getElementById(id);const fmt=n=>n.toLocaleString('fr-FR').replace(/[  ]/g,' ');const mm=n=>fmt(n)+' mm';const M=s=>`<div class="math">${s}</div>`;const L=s=>`<div class="label">${s}</div>`;const R=s=>`<span class="result">${s}</span>`;const C=s=>`<div class="conclusion">${s}</div>`;const S=(a,b)=>L(a)+M(b);
+const data=[{p:'A',g:5,d:605,hg:902,hd:1142,Hg:897,Hd:1137},{p:'B',g:610,d:1210,hg:1144,hd:1384,Hg:1139,Hd:1379},{p:'C',g:1215,d:1815,hg:1386,hd:1626,Hg:1381,Hd:1621}];
+const qtext=[null,{title:'Calculer la largeur d’un panneau, en tenant compte des quatre jeux de 5 mm.',prompt:''},{title:'Déterminer la position des deux bords de chaque panneau.',prompt:'Toutes les positions sont mesurées depuis le bord gauche de l’ouverture (x = 0).'}, {title:'Calculer la variation totale de hauteur, puis le coefficient de pente.',prompt:'Indiquer également de combien la hauteur augmente pour 100 mm de déplacement horizontal.'},{title:'Calculer les hauteurs sous la pente, puis les hauteurs de découpe.',prompt:'À chaque position x trouvée à la question 2, calculer la hauteur disponible. Retirer ensuite le jeu vertical prévu. Détailler au moins un calcul complet.'}];
+const slides=[];const add=(q,type,part,steps,p=null)=>slides.push({q,type,part,steps,p});
+const table=(heads,rows)=>`<table class="summary"><thead><tr>${heads.map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>${rows.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')}</tbody></table>`;
+add(1,'width','',[
+ S('Largeur occupée par les jeux','4 × 5 = 20 mm'),
+ S('Largeur disponible','1 820 − 20 = 1 800 mm'),
+ S('Largeur d’un panneau','1 800 ÷ 3 = '+R('600 mm'))]);
+for(const [i,p] of data.entries()){
+ const previous=i?data[i-1].d:0;
+ let steps=[S('Bord gauche',`x<sub>G</sub> = ${fmt(previous)} + 5 = ${R(mm(p.g))}`),S('Bord droit',`x<sub>D</sub> = ${fmt(p.g)} + 600 = ${R(mm(p.d))}`)];
+ if(i===2)steps.push(S('Jeu à droite','1 820 − 1 815 = 5 mm'));
+ add(2,'pos','Panneau '+p.p,steps,p);
+}
+add(2,'possum','',[table(['Panneau','Bord gauche','Bord droit'],data.map(p=>[p.p,fmt(p.g)+' mm',fmt(p.d)+' mm']))]);
+add(3,'slope','',[
+ S('Variation totale de hauteur','Δh = 1 628 − 900 = '+R('728 mm')),
+ S('Coefficient de pente','a = 728 ÷ 1 820 = '+R('0,4')),
+ S('Pour 100 mm horizontalement','100 × 0,4 = '+R('40 mm'))]);
+// Q4 : un exemple entier, puis les autres panneaux, enfin la généralisation.
+function edgeSlide(p,side){
+ const x=p[side],hh=side==='g'?p.hg:p.hd,cut=side==='g'?p.Hg:p.Hd,gain=hh-900,n=fmt(x);
+ const intro=p.p==='B'&&side==='g';
+ const trigger=(text,aria)=>`<button class="cross-trigger" data-x="${x}" aria-label="${aria}" title="Produit en croix">${text}</button>`;
+ add(4,'method',`Panneau ${p.p} — bord ${side==='g'?'gauche':'droit'}`,[
+   M(`x = ${mm(x)}`),
+   L('Hauteur de départ')+M('<span class="blue">900 mm</span>'),
+   '',
+   L('Hauteur supplémentaire')+M(trigger('Δh = ?', 'Ouvrir le tableau de proportionnalité')),
+   M(`<span class="orange">Δh = 0,4 × ${n}</span>`)+M(trigger(`Δh = ${mm(gain)}`,'Revoir le produit en croix')),
+   L('Hauteur disponible')+M(`H(${n}) = <span class="blue">900</span> + <span class="orange">${fmt(gain)}</span>`)+M(`H(${n}) = ${mm(hh)}`),
+   L('Hauteur de découpe')+M(`D(${n}) = ${fmt(hh)} − 5`)+M(`D(${n}) = ${R(mm(cut))}`)
+ ],{p:p.p,x,hh,cut,gain,side,intro});
+}
+// Montrer les deux bords du panneau B, puis conclure avec la formule générale.
+for(const side of ['g','d'])edgeSlide(data[1],side);
+add(4,'general','Formule générale',[
+ L('Hauteur de départ')+M('<span class="blue">900 mm</span>'),
+ L('Hauteur supplémentaire')+M('<span class="orange">Δh(x) = 0,4 × x</span>'),
+ L('Hauteur disponible')+M('<span class="general-result">H(x) = <span class="blue">900</span> + <span class="orange">0,4x</span></span>'),
+ L('Hauteur de découpe')+M('D(x) = H(x) − 5')+M('D(x) = '+R('895 + 0,4x'))
+]);
+let idx=0,st=0,animate=true;const get=()=>slides[idx];
+function wrap(s){return `<svg viewBox="0 0 820 435" role="img" aria-label="Schéma technique animé" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="wood" width="19" height="46" patternUnits="userSpaceOnUse"><rect width="19" height="46" fill="#dfbd96"/><path d="M4 0 Q7 16 4 46 M13 0 Q10 26 15 46" fill="none" stroke="#a77b51" stroke-width=".7" opacity=".26"/></pattern><marker id="arr" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#64748b"/></marker><marker id="ab" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#1c5db1"/></marker><marker id="ao" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#b85a12"/></marker><marker id="ag" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#08775b"/></marker></defs>${s}</svg>`}
+const T=(x,y,s,cls='t',anchor='middle')=>`<text x="${x}" y="${y}" class="${cls}" text-anchor="${anchor}">${s}</text>`;
+const P=(d,cls='line',extra='')=>`<path d="${d}" class="${cls}" ${extra}/>`;
+const rect=(x,y,w,h,cls='cardbox',extra='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" class="${cls}" ${extra}/>`;
+const group=(n,s)=>st>=n?`<g class="${animate&&st===n?'newsvg':''}">${s}</g>`:'';
+const line=(x1,y1,x2,y2,c='blueStroke',draw=true,extra='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="measure ${c} ${draw?'draw':''}" ${draw?'pathLength="1"':''} ${extra}/>`;
+const tick=(x,y)=>P(`M${x} ${y-7}v14`,'dim');
+function dimH(a,b,y,label,cls='t',extra=''){return P(`M${a} ${y-9}v18 M${b} ${y-9}v18 M${a} ${y}H${b}`,'dim',extra)+T((a+b)/2,y-9,label,cls)}
+function dimV(x,a,b,label,cls='t',anchor='end'){return P(`M${x-6} ${a}h12 M${x-6} ${b}h12 M${x} ${a}V${b}`,'dim')+`<text x="${x+(anchor==='end'?-10:10)}" y="${(a+b)/2+6}" class="${cls}" text-anchor="${anchor}">${label}</text>`}
+// Plan horizontal : jeux agrandis pour la lecture, positions calculées avec les vraies cotes.
+const gx=[42,286,530,774], px=[58,302,546], pw=228;
+function strip(selected=-1){let s=rect(30,75,12,126,'cardbox','fill="#a7b3bf"')+rect(790,75,12,126,'cardbox','fill="#a7b3bf"');s+=P('M30 204H802','outline');for(let i=0;i<3;i++){s+=rect(px[i],87,pw,112,i===selected||selected<0?'wood':'ghost');s+=T(px[i]+pw/2,135,data[i].p,'big');}s+=T(42,231,'x = 0','s','start');return s}
+function gapMark(i,showLabel=true){const x=gx[i]+8;return `<rect x="${gx[i]}" y="87" width="16" height="112" fill="#e2f5ee" stroke="#08775b" stroke-width="1.2" class="pulse"/>`+P(`M${x} 83V51`,'measure greenStroke draw','pathLength="1"')+(showLabel?T(i===0?45:i===3?780:x,41,'5 mm','num greenfill'):'')}
+function q1(){let s=strip()+dimH(42,790,265,'1 820 mm','num');s+=group(1,[0,1,2,3].map(i=>gapMark(i)).join(''));
+ s+=group(2,rect(42,318,748,32,'cardbox')+`<rect x="42" y="318" width="748" height="32" rx="4" fill="#dbe9fb" class="slide"/>`+T(416,341,'1 800 mm de largeur utile','num bluefill'));
+ s+=group(3,px.map((x,i)=>dimH(x,x+pw,389,'600 mm','num bluefill')).join(''));return wrap(s)}
+function positionFig(p){const i=data.indexOf(p),g=px[i],d=g+pw;let s=strip(i);s+=dimH(42,790,273,'1 820 mm','s');s+=gapMark(i,false);s+=T(gx[i]+8,46,'5 mm','num greenfill');
+ s+=group(1,line(42,310,g,310,'blueStroke',true)+P(`M42 300v20 M${g} 300v20 M${g} 199V310`,'dash')+T((42+g)/2<80?105:(42+g)/2,300,'xG = '+mm(p.g),'num bluefill')+`<circle cx="${g}" cy="199" r="5" fill="#1c5db1"/>`);
+ s+=group(2,line(42,366,d,366,'orangeStroke',true)+P(`M42 356v20 M${d} 356v20 M${d} 199V366`,'dash')+T((42+d)/2,355,'xD = '+mm(p.d),'num orangefill')+`<circle cx="${d}" cy="199" r="5" fill="#b85a12"/>`+dimH(g,d,72,'600 mm','num'));
+ if(i===2&&st>=3)s+=gapMark(3);return wrap(s)}
+function posSum(){let s=strip();if(st){for(let i=0;i<3;i++){const p=data[i],a=px[i],b=a+pw;s+=P(`M${a} 199v50 M${b} 199v50`,'dash')+T(a+3,263,fmt(p.g),'num bluefill','start')+T(b-3,263,fmt(p.d),'num orangefill','end')+dimH(a,b,67,'600 mm','s');}s+=line(42,347,790,347,'blueStroke',true)+T(42,372,'0','t')+T(790,372,'1 820','t');}return wrap(s)}
+// Élévation à échelle identique suivant x et y. 1 mm = 0,23 unité SVG.
+const ox=91,oy=389,k=.23, X=x=>ox+k*x,Y=h=>oy-k*h, h=x=>900+.4*x;
+function elevation(focus=null,showPos=true){let s=`<path d="M${ox} ${oy}V${Y(900)}L${X(1820)} ${Y(1628)}V${oy}Z" fill="#f2f5f8" stroke="#cfd9e3" stroke-width="1.2"/>`;for(const p of data){const a=X(p.g),b=X(p.d);s+=`<path d="M${a} ${oy}V${Y(p.Hg)}L${b} ${Y(p.Hd)}V${oy}Z" class="${focus===p.p?'wood':'ghost'}"/>`;s+=T((a+b)/2,oy-30,p.p,focus===p.p?'big':'t');}s+=P(`M${ox-14} ${oy}H${X(1820)+15}`,'outline')+P(`M${ox} ${Y(900)}L${X(1820)} ${Y(1628)}`,'outline')+(showPos?T(ox,oy+28,'0','t')+T(X(1820),oy+28,'1 820','t'):'');return s}
+function baseHeight(){return line(ox-20,oy,ox-20,Y(900),'blueStroke',true)+P(`M${ox-26} ${oy}h12 M${ox-26} ${Y(900)}h12`,'blueStroke measure')+`<text x="${ox-32}" y="${(oy+Y(900))/2}" text-anchor="middle" transform="rotate(-90 ${ox-32} ${(oy+Y(900))/2})" class="num bluefill">900 mm</text>`}
+function slopeFig(){let s=elevation(null,false);const vx=X(1820)+16,mid=(Y(1628)+oy)/2;s+=baseHeight()+P(`M${vx-6} ${Y(1628)}h12 M${vx-6} ${oy}h12 M${vx} ${Y(1628)}V${oy}`,'dim')+`<text x="${vx+15}" y="${mid}" transform="rotate(-90 ${vx+15} ${mid})" text-anchor="middle" class="num">1 628 mm</text>`;s+=dimH(ox,X(1820),oy+34,'1 820 mm','num');s+=group(1,`<path d="M${ox} ${Y(900)}H${X(1820)}V${Y(1628)}Z" fill="#f9e3c9" fill-opacity=".6"/>`+P(`M${ox} ${Y(900)}H${X(1820)}`,'dash')+line(X(1820),Y(900),X(1820),Y(1628),'orangeStroke',true)+T(X(1820)-13,(Y(900)+Y(1628))/2,'728 mm','num orangefill','end')+P(`M${X(1820)-13} ${Y(900)}v-13h13`,'orangeStroke measure'));
+ s+=group(2,line(ox,Y(900),X(1820),Y(900),'blueStroke',true)+T((ox+X(1820))/2,Y(900)+28,'1 820 mm','num bluefill'));
+ s+=group(3,rect(565,204,240,168,'cardbox')+`<path d="M585 326H765V254Z" fill="#f9e3c9" stroke="#b85a12" stroke-width="1.6"/>`+line(585,326,765,326,'blueStroke',true)+line(765,326,765,254,'orangeStroke',true)+T(675,348,'100 mm','num bluefill')+T(754,286,'40','num orangefill','end')+T(754,303,'mm','s','end')+T(685,229,'Détail agrandi','s'));return wrap(s)}
+
+function wrapTall(s){return wrap(s).replace('0 0 820 435','0 0 820 540')}
+const o4=86, b4=480, k4=.26, X4=x=>o4+k4*x, Y4=h=>b4-k4*h;
+function elev4(focus){let s=`<path d="M${o4} ${b4}V${Y4(900)}L${X4(1820)} ${Y4(1628)}V${b4}Z" fill="#f6f7f8" stroke="#d7dee5"/>`;
+ for(const p of data){const a=X4(p.g),b=X4(p.d);s+=`<path d="M${a} ${b4}V${Y4(p.Hg)}L${b} ${Y4(p.Hd)}V${b4}Z" class="${focus===p.p?'wood':'ghost'}"/>`+T((a+b)/2,b4-27,p.p,focus===p.p?'big':'t');}
+ return s+P(`M${o4-13} ${b4}H${X4(1820)+15}`,'outline')+P(`M${o4} ${Y4(900)}L${X4(1820)} ${Y4(1628)}`,'outline')+T(o4,b4+25,'0','t')+T(X4(1820),b4+25,'1 820','t');}
+function rotLabel(x,y,t,cls='num bluefill'){return `<text x="${x}" y="${y}" transform="rotate(-90 ${x} ${y})" class="${cls}" text-anchor="middle">${t}</text>`}
+function vMeasure(x,yTop,yBottom,color='blueStroke'){return line(x,yBottom,x,yTop,color,true)+P(`M${x-6} ${yTop}h12 M${x-6} ${yBottom}h12`,'measure '+color);}
+
+// Question 4 : animation géométrique continue, à l'échelle sur la vue d'ensemble.
+// La loupe est une vue locale de la pente, avec la même échelle en x et en y.
+const B4='#1c5db1', O4='#b85a12', G4='#08775b', D4='#253e53';
+const vO=100,vF=468,vK=.25,vX=x=>vO+x*vK,vY=h=>vF-h*vK,vH=x=>900+.4*x;
+const mix=(a,b,t)=>a+(b-a)*t, clamp=t=>Math.max(0,Math.min(1,t)), ease=t=>{t=clamp(t);return t*t*(3-2*t)}, phase=(t,a,b)=>ease((t-a)/(b-a));
+const vL=(x1,y1,x2,y2,c=D4,w=2,more='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" ${more}/>`;
+const vText=(x,y,t,c='v4dark',align='middle',size='v4label')=>`<text x="${x}" y="${y}" text-anchor="${align}" class="${size} ${c}">${t}</text>`;
+const vRot=(x,y,t,c='v4dark',size='v4label')=>`<text x="${x}" y="${y}" text-anchor="middle" transform="rotate(-90 ${x} ${y})" class="${size} ${c}">${t}</text>`;
+const vDot=(x,y,c,r=4)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="#fff" stroke-width="1.4"/>`;
+const vFade=(s,t)=>`<g opacity="${clamp(t)}">${s}</g>`;
+function vMeasure(x,y1,y2,c,w=2.3,ticks=true){
+ return vL(x,y1,x,y2,c,w)+(ticks?vL(x-5,y1,x+5,y1,c,1.8)+vL(x-5,y2,x+5,y2,c,1.8):'');
+}
+function vDimH(x1,x2,y,c=B4){return vL(x1,y,x2,y,c,2)+vL(x1,y-6,x1,y+6,c,1.7)+vL(x2,y-6,x2,y+6,c,1.7)}
+function vWrap(s){return `<svg viewBox="0 0 820 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Élévation cotée sous escalier et détail du jeu vertical">
+<defs>
+ <linearGradient id="v4beam" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e0e5e9"/><stop offset="1" stop-color="#a9b5bf"/></linearGradient>
+ <linearGradient id="v4oak" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#d5b18a"/><stop offset=".48" stop-color="#e8cbab"/><stop offset="1" stop-color="#d2ae84"/></linearGradient>
+ <pattern id="v4grain" width="49" height="104" patternUnits="userSpaceOnUse"><rect width="49" height="104" fill="url(#v4oak)"/><path d="M5 -10 Q13 22 7 52 T10 115 M20 -8 Q14 28 23 62 T20 112 M36 -8 Q43 25 36 58 T40 112 M29 0 C34 30 25 51 30 104" fill="none" stroke="#9c704a" stroke-opacity=".23" stroke-width=".8"/><path d="M2 0 Q7 40 2 104 M46 0 Q40 52 46 104" stroke="#f6e5d1" stroke-opacity=".5" fill="none"/></pattern>
+ <clipPath id="v4zoomclip"><rect x="590" y="160" width="216" height="202" rx="8"/></clipPath>
+ </defs>${s}</svg>`}
+function vBoard(p,mode='ghost'){
+ const a=vX(p.g),b=vX(p.d),cut=mode==='finished'?5:0;
+ let fill=mode==='ghost'?'#f0f3f5':'url(#v4grain)';
+ let outline=mode==='ghost'?'#c5ced6':'#a78460';
+ return `<path d="M${a} ${vF} V${vY(p.hg-cut)} L${b} ${vY(p.hd-cut)} V${vF}Z" fill="${fill}" fill-opacity="${mode==='active'?.45:1}" stroke="${outline}" stroke-width="1" ${mode==='ghost'?'stroke-dasharray="4 4"':''}/>`;
+}
+function vRoom(focus,finished=false){
+ const l=vX(0),r=vX(1820),yl=vY(900),yr=vY(1628);
+ let s=`<path d="M${l} ${vF}V${yl}L${r} ${yr}V${vF}Z" fill="#fafbfc" stroke="#d8e0e7"/>`;
+ for(const p of data)s+=vBoard(p,p.p===focus?(finished?'finished':'active'):'ghost');
+ // The stair treads are illustrative; the underside is the measured line.
+ const n=12,dx=(r-l)/n,dy=(yl-yr)/n;
+ let stair=`M${l} ${yl-24}`;
+ for(let i=0;i<n;i++)stair+=` h${dx} v${-dy}`;
+ stair+=` L${r} ${yr} L${l} ${yl} Z`;
+ s+=`<path d="${stair}" fill="url(#v4beam)" stroke="#718392" stroke-width="1.1" stroke-linejoin="round"/>`;
+ s+=vL(l,yl,r,yr,D4,3.2)+vL(l-17,vF,r+17,vF,D4,2.4);
+ s+=`<path d="M${l-17} ${vF+3}H${r+17}V${vF+10}H${l-17}Z" fill="#e2e8ed"/>`;
+ for(const p of data)s+=vText((vX(p.g)+vX(p.d))/2,vF-22,p.p,'v4dark','middle','v4num');
+ s+=vText(l,vF+29,'0','v4dark','middle','v4small')+vText(r,vF+29,'1 820','v4dark','middle','v4small');
+ return s;
+}
+function vPosition(x,t,symbolic=false){
+ const p=vX(x),a=vX(0),u=mix(a,p,t),yy=vF+51;
+ let s=vDimH(a,u,yy,B4)+vL(u,vF+3,u,yy+7,B4,1.3,'stroke-dasharray="3 4"');
+ s+=vDot(u,vF,B4,5);
+ if(t>.72){let lx=x<150?a+47:(a+p)/2; s+=vFade(vText(lx,yy-9,symbolic?'x':'x = '+fmt(x)+' mm','v4blue','middle','v4label'),phase(t,.72,1));}
+ return s;
+}
+function vZoom(x,t=1,actualHeight=null){
+ // Local enlargement: 6 units/mm in both directions. 5 mm -> 30 units.
+ const cx=vX(x),cy=vY(vH(x)),l=590,r=806,mid=698;
+ const yl=240,yr=yl-.4*(r-l),off=30;
+ const fade=phase(t,0,.24),cut=phase(t,.40,.82),measure=phase(t,.78,1);
+ let s=vFade(`<circle cx="${cx}" cy="${cy}" r="10" fill="none" stroke="${G4}" stroke-width="1.7"/>`+`<path d="M${cx+8} ${cy-5} L${Math.max(cx+22,574)} 145 L590 160" stroke="${G4}" stroke-width="1.4" stroke-dasharray="4 5" fill="none"/>`,fade);
+ let inner=`<rect x="590" y="160" width="216" height="202" fill="#f7f9fa"/>`;
+ // A detail of the top edge; the upper reference plane stays fixed.
+ inner+=`<path d="M${l} ${yl} L${r} ${yr} L${r} ${yr-32} L${l} ${yl-32}Z" fill="url(#v4beam)" stroke="#80909e" stroke-width="1.3"/>`;
+ inner+=`<path d="M${l} ${yl} L${r} ${yr} L${r} ${yr+off*cut} L${l} ${yl+off*cut}Z" fill="#e1f3eb"/>`;
+ inner+=`<path d="M${l} ${yl+off*cut} L${r} ${yr+off*cut} V362 H${l}Z" fill="url(#v4grain)" stroke="#a78460" stroke-width="1.2"/>`;
+ inner+=vL(l,yl,r,yr,D4,2.6);
+ // The trim line travels along the board, then the 5 mm strip disappears.
+ if(t>.24&&t<.82){const d=phase(t,.24,.52);inner+=vL(l,yl+off,r,yr+off,G4,1.5,'stroke-dasharray="5 5" opacity=".55"')+vL(l,yl+off,mix(l,r,d),mix(yl+off,yr+off,d),G4,3.3);}
+ if(measure>0){const my=yl-.4*(mid-l);inner+=vFade(vMeasure(mid,my,my+off,G4,2.6)+vText(mid+13,my+off/2+6,'5 mm','v4green','start','v4num'),measure);}
+ s+=vFade(`<rect x="590" y="160" width="216" height="202" rx="8" fill="#f7f9fa" stroke="#d5e0e6" stroke-width="1.2"/><g clip-path="url(#v4zoomclip)">${inner}</g><rect x="590" y="160" width="216" height="202" rx="8" fill="none" stroke="#bfcdd5"/>`+vText(698,149,'Jeu vertical','v4green','middle','v4label')+vText(698,386,'Détail agrandi','v4dark','middle','v4small'),fade);
+ return s;
+}
+// Sur le bord A gauche, 5 mm et 2 mm sont presque invisibles à l'échelle générale.
+// La loupe temporaire utilise une échelle identique horizontalement et verticalement.
+function vTinyTriangle(x,gain,t,unknown=false){
+ const l=618,by=288,k=24,rx=l+x*k,ty=by-gain*k,u=mix(l,rx,t),v=mix(by,ty,t);
+ let inner=`<rect x="590" y="160" width="216" height="202" rx="8" fill="#fafbfc" stroke="#cbd7e0"/>`;
+ inner+=`<path d="M${l} ${by}H${u}V${v}Z" fill="#f5cb91" fill-opacity=".6"/>`;
+ inner+=vL(l,by,u,by,B4,3)+vL(u,by,u,v,O4,3.8)+vL(l,by,u,v,O4,2.4);
+ if(t>.85)inner+=vText((l+rx)/2,by+28,mm(x),'v4blue','middle','v4small')+vText(rx-9,ty-10,unknown?'?':mm(gain),'v4orange','end','v4label');
+ inner+=vText(698,149,'Variation de hauteur','v4orange','middle','v4small')+vText(698,386,'Détail agrandi','v4dark','middle','v4small');
+ return vFade(`<circle cx="${vX(x)}" cy="${vY(900+gain)}" r="9" fill="none" stroke="${O4}" stroke-width="1.5"/><path d="M${vX(x)+8} ${vY(900+gain)} L568 151 L590 160" stroke="${O4}" stroke-dasharray="4 5" fill="none" opacity=".55"/>`+inner,phase(t,0,.25));
+}
+// Q4 : montrer successivement le repérage, la hauteur constante,
+// la variation, la somme et enfin le jeu de pose. Une seule animation principale.
+function methodFig(d,t=1){
+ const {x,hh,cut,gain,symbolic}=d,xx=vX(x),yt=vY(hh),y0=vY(900),a=vX(0),base=vF,small=x<100,far=x>1500;
+ let s=vRoom(d.p,st>=7&&t>.8);
+ const active=st===0?'':st===1?ease(t):1;
+ const position=()=>vPosition(x,active||0,symbolic);
+ const dashed=(x1,y1,x2,y2,c='#90a0b0')=>vL(x1,y1,x2,y2,c,1.3,'stroke-dasharray="5 5"');
+ const txt=(xp,yp,value,c='v4dark',align='start')=>vText(xp,yp,value,c,align,'v4label');
+ const cap=(xp,yp,value,c='v4dark',align='start')=>vText(xp,yp,value,c,align,'v4small');
+ if(st===0){
+  // Poser le problème avant tout calcul. Seule la hauteur cherchée est visible.
+  s+=vL(xx,base,xx,yt,D4,2.4,'stroke-dasharray="7 6"')+vDot(xx,base,B4,5)+vDot(xx,yt,D4,5);
+  s+=vText(xx+16,(base+yt)/2,'?','v4dark','start','v4num');
+  return vWrap(s);
+ }
+ s+=position();
+ if(st===1){
+  s+=vFade(dashed(xx,base,xx,yt)+vDot(xx,yt,D4,4)+vText(xx+14,(base+yt)/2,'?','v4dark','start','v4num'),phase(t,.72,1));
+  return vWrap(s);
+ }
+ if(st===2){
+  // On mesure d'abord le départ. Aucun triangle ni variation à ce stade.
+  const p=phase(t,0,.78);
+  s+=vL(a,base,a,mix(base,y0,p),B4,5)+vDot(a,base,B4,4);
+  if(p>.72)s+=vFade(vMeasure(a-17,y0,base,B4,2)+vRot(a-30,(y0+base)/2,'900 mm','v4blue','v4num'),phase(p,.72,1));
+  s+=dashed(xx,base,xx,yt)+vText(xx+14,(base+yt)/2,'?','v4dark','start','v4num');
+  return vWrap(s);
+ }
+ if(st===3){
+  // La cote de 900 mm glisse horizontalement, sans se déformer.
+  const p=phase(t,0,.86),u=mix(a,xx,p);
+  s+=vL(a,base,a,y0,B4,1.8,'opacity=".35"')+dashed(a,y0,u,y0,B4);
+  s+=vL(u,base,u,y0,B4,5)+vDot(u,y0,B4,4);
+  s+=vRot(u+17,(base+y0)/2,'900 mm','v4blue','v4num');
+  if(p>.9)s+=vFade(dashed(xx,y0,xx,yt,O4),phase(p,.9,1));
+  return vWrap(s);
+ }
+ if(st===4||st===5){
+  // Triangle à pente constante. Le déplacement horizontal et la montée
+  // sont couplés géométriquement ; les valeurs ne s'affichent qu'à la fin.
+  const p=st===4?phase(t,0,.85):1,u=mix(a,xx,p),v=mix(y0,yt,p);
+  s+=vL(xx,base,xx,y0,B4,4)+vRot(xx+16,(base+y0)/2,'900 mm','v4blue','v4num');
+  s+=`<path d="M${a} ${y0}H${u}V${v}Z" fill="#f6d5aa" fill-opacity=".65"/>`;
+  s+=vL(a,y0,u,y0,B4,2.4)+vL(u,y0,u,v,O4,4)+vL(a,y0,u,v,O4,2.4)+vDot(u,v,O4,4.5);
+  if(small){s+=vTinyTriangle(x,gain,p,st===4);}
+  else if(p>.82){
+   s+=vFade(cap((a+xx)/2,y0+22,symbolic?'x':mm(x),'v4blue','middle')+txt(xx+13,(y0+yt)/2+7,st===4?'Δh = ?':mm(gain),'v4orange')+`<path d="M${xx-10} ${y0}v-10h10" fill="none" stroke="${O4}" stroke-width="1.5"/>`,phase(p,.82,1));
+  }
+  return vWrap(s);
+ }
+ if(st===6){
+  // Les deux hauteurs s'additionnent. Le triangle disparaît pour dégager la vue.
+  const p=phase(t,0,.84),dx=xx+(small?45:-26);
+  s+=vL(xx,base,xx,y0,B4,5)+vL(xx,y0,xx,yt,O4,5)+vDot(xx,y0,B4,4)+vDot(xx,yt,O4,4);
+  s+=vRot(xx+16,(base+y0)/2,'900 mm','v4blue','v4num');
+  if(small){s+=vTinyTriangle(x,gain,1);}
+  else{s+=txt(xx+13,(y0+yt)/2+7,symbolic?'0,4x':mm(gain),'v4orange');}
+  s+=dashed(xx,yt,dx,yt,D4)+vMeasure(dx,base,mix(base,yt,p),D4,2.5);
+  if(p>.7)s+=vFade(vRot(dx+(small?15:-13),(base+yt)/2,symbolic?'H(x)':mm(hh),'v4dark','v4num'),phase(p,.7,1));
+  return vWrap(s);
+ }
+ // Dernière étape : seule la hauteur de découpe et la loupe restent.
+ // La loupe montre d'abord la pente et le panneau jointif, puis retire 5 mm.
+ const z=phase(t,.40,.82),top=mix(yt,vY(cut),z),dx=xx+(small?24:12);
+ s+=vL(xx,base,xx,top,z>.25?G4:D4,3.8)+vMeasure(dx,top,base,z>.25?G4:D4,2.2);
+ s+=vRot(dx+15,(base+top)/2,symbolic?(z>.85?'D(x)':'H(x)'):(z>.85?mm(cut):mm(hh)),z>.85?'v4green':'v4dark','v4num');
+ s+=vDot(xx,top,z>.25?G4:D4,4)+vZoom(x,t);
+ return vWrap(s);
+}
+function generalFig(t=1){
+ const a=vX(0),xx=vX(1000),y0=vY(900),yt=vY(1300),base=vF;
+ let s=vRoom(null,false);
+ if(st===0)return vWrap(s);
+ s+=vL(a,base,a,y0,B4,4)+vRot(a-20,(base+y0)/2,'900 mm','v4blue','v4num');
+ if(st>=2){const p=st===2?phase(t,0,.85):1,u=mix(a,xx,p),v=mix(y0,yt,p);
+  s+=vPosition(1000,p,true)+vL(u,base,u,y0,B4,4)+vRot(u+16,(base+y0)/2,'900 mm','v4blue','v4num');
+  s+=`<path d="M${a} ${y0}H${u}V${v}Z" fill="#f6d5aa" fill-opacity=".65"/>`+vL(a,y0,u,y0,B4,2.4)+vL(u,y0,u,v,O4,4)+vL(a,y0,u,v,O4,2.4);
+  if(p>.9)s+=vText(xx+13,(y0+yt)/2+7,'0,4x','v4orange','start');
+ }
+ if(st===3){const p=phase(t,0,.8),dx=xx-27;s+=vMeasure(dx,base,mix(base,yt,p),D4,2.6)+vFade(vRot(dx-15,(base+yt)/2,'H(x)','v4dark','v4num'),phase(p,.65,1));}
+ if(st===4){s=vRoom(null,false)+vPosition(1000,1,true)+vL(xx,base,xx,mix(yt,vY(1295),phase(t,.4,.82)),G4,4)+vRot(xx-18,(base+yt)/2,'D(x)','v4green','v4num')+vZoom(1000,t);}
+ return vWrap(s);
+}
+function finalFig(){let s='';const sc=.205,by=365;for(let i=0;i<3;i++){const p=data[i],a=115+i*245,b=a+600*sc,yg=by-p.Hg*sc,yd=by-p.Hd*sc;s+=`<path d="M${a} ${by}V${yg}L${b} ${yd}V${by}Z" class="${st?'wood':'ghost'}"/>`+T((a+b)/2,by-25,p.p,'big');if(st>=1){s+=P(`M${a-13} ${yg}V${by} M${b+13} ${yd}V${by} M${a-19} ${yg}h12 M${a-19} ${by}h12 M${b+7} ${yd}h12 M${b+7} ${by}h12`,'dim')+`<text x="${a-23}" y="${(yg+by)/2}" transform="rotate(-90 ${a-23} ${(yg+by)/2})" class="num greenfill" text-anchor="middle">${mm(p.Hg)}</text><text x="${b+35}" y="${(yd+by)/2}" transform="rotate(-90 ${b+35} ${(yd+by)/2})" class="num greenfill" text-anchor="middle">${mm(p.Hd)}</text>`+dimH(a,b,393,'600 mm','num bluefill');}if(st>=2)s+=P(`M${a} ${yg-5*sc}L${b} ${yd-5*sc}`,'greenStroke measure');}return wrap(s)}
+
+// Tableau de proportionnalité : trois valeurs à dévoiler une par une,
+// puis le produit en croix et le report de la réponse.
+let crossRaf=0,crossX=0,crossRunning=false,crossDone=false,crossRevealed=0;
+const crossModal=$('crossModal'), crossGraphic=$('crossGraphic');
+function crossClose(){cancelAnimationFrame(crossRaf);crossRunning=false;crossDone=false;crossRevealed=0;crossModal.hidden=true;crossGraphic.innerHTML='';}
+function dismissCross(){const completed=crossDone;crossClose();if(completed&&get().type==='method'&&st===4){st=5;animate=false;render();}}
+function crossOpen(x){cancelAnimationFrame(crossRaf);crossX=x;crossRunning=false;crossDone=false;crossRevealed=0;crossModal.hidden=false;drawCross(0);}
+function drawCross(t){
+ const x=crossX,ans=Math.round(x*.4*10)/10,a=phase(t,0,.30),b=phase(t,.34,.58),c=phase(t,.62,.86),show=phase(t,.87,1);
+ const cell=(x,y,w,h,fill,stroke,extra='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9" fill="${fill}" stroke="${stroke}" stroke-width="2" ${extra}/>`;
+ const tx=(x,y,v,color=D4,size=34,weight=700,anchor='middle',more='')=>`<text x="${x}" y="${y}" text-anchor="${anchor}" fill="${color}" font-size="${size}" font-weight="${weight}" ${more}>${v}</text>`;
+ const arrow=(x1,y1,x2,y2,f,color,marker)=>f>0?vL(x1,y1,mix(x1,x2,f),mix(y1,y2,f),color,4,`marker-end="url(#${marker})"`):'';
+ let inner=`<defs><marker id="cpO" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="${O4}"/></marker><marker id="cpB" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="${B4}"/></marker><marker id="cpG" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="${G4}"/></marker></defs>`;
+ inner+=tx(410,46,'Tableau de proportionnalité',D4,29);
+ inner+=tx(24,137,'Déplacement',B4,22,700,'start')+tx(24,164,'horizontal',B4,22,700,'start');
+ inner+=tx(24,288,'Augmentation',O4,22,700,'start')+tx(24,315,'de hauteur',O4,22,700,'start');
+ const cells=[{x:255,y:104,v:'1 mm',c:B4,desc:'Départ : 1 millimètre horizontal',fill:'#eaf2ff'}, {x:544,y:104,v:mm(x),c:B4,desc:'Déplacement horizontal recherché',fill:'#eaf2ff'}, {x:255,y:254,v:'0,4 mm',c:O4,desc:'Augmentation de hauteur pour 1 mm',fill:'#fff1df'}, {x:544,y:254,v:'?',c:O4,desc:'Calculer la valeur manquante',fill:'#fff1df'}];
+ const state=[
+   {shown:true,ready:false},
+   {shown:crossRevealed>=2,ready:crossRevealed===1&&!crossRunning&&!crossDone},
+   {shown:crossRevealed>=1,ready:crossRevealed===0&&!crossRunning&&!crossDone},
+   {shown:true,ready:crossRevealed>=2&&!crossRunning&&!crossDone}
+ ];
+ cells.forEach((v,i)=>{
+  const known=state[i].shown&&(i!==3||crossDone),ready=state[i].ready,answer=i===3&&show>.05;
+  const fill=answer?'#e7f5ed':known?v.fill:ready?'#f8fbff':'#f5f7f9',stroke=answer?G4:ready?B4:known?'#b8cbdc':'#d7e0e8';
+  let value='';
+  if(i===3){value=answer?mm(ans):'?';}
+  else if(known){value=v.v;}
+  else if(ready){value='· · ·';}
+  const interactive = ready || (i===3 && crossRevealed>=2 && !crossRunning && !crossDone);
+  const groupAttr=interactive?`class="cross-question" data-cell="${i}" tabindex="0" role="button" aria-label="${v.desc}"`:'aria-hidden="true"';
+  inner+=`<g ${groupAttr}>${cell(v.x,v.y,214,99,fill,stroke,ready?'stroke-dasharray="7 5"':'')}${value?tx(v.x+107,v.y+61,value,answer?G4:known?v.c:ready?B4:'#a5b1bf',i===3&&!answer?42:34):''}</g>`;
+ });
+ // Ne faire apparaître que la flèche en cours ; les précédentes restent fines et immobiles.
+ inner+=arrow(592,181,422,276,a,O4,'cpO')+arrow(362,254,362,202,b,B4,'cpB')+arrow(420,181,591,276,c,G4,'cpG');
+ if(a>.75)inner+=vFade(tx(504,219,'×',O4,27,700,'middle','paint-order="stroke" stroke="white" stroke-width="5"'),phase(a,.75,1));
+ if(b>.5)inner+=vFade(tx(339,237,'÷',B4,27),phase(b,.5,1));
+ if(a>.5)inner+=vFade(tx(172,439,'Δh =',D4,32,400,'middle','class="cross-math"')+tx(350,414,`${fmt(x)} × 0,4`,O4,34,400,'middle','class="cross-math"')+vL(241,430,459,430,D4,1.8),phase(a,.5,1));
+ if(b>0)inner+=vFade(tx(350,466,'1',B4,33,400,'middle','class="cross-math"'),b);
+ if(show>0)inner+=vFade(tx(492,441,'=',D4,34,400,'middle','class="cross-math"')+`<rect x="520" y="401" width="229" height="61" rx="7" fill="#edf8f3" stroke="${G4}" stroke-width="1.5"/>`+tx(634.5,440,mm(ans),G4,34),show);
+ crossGraphic.innerHTML=`<svg viewBox="0 0 820 500" xmlns="http://www.w3.org/2000/svg" aria-label="Tableau de proportionnalité à compléter">${inner}</svg>`;
+ const q=crossGraphic.querySelector('.cross-question');
+ if(q){const action=()=>{const cell=Number(q.dataset.cell); if(cell===2&&crossRevealed===0){crossRevealed=1;drawCross(0);}else if(cell===1&&crossRevealed===1){crossRevealed=2;drawCross(0);}else if(cell===3&&crossRevealed>=2){crossRevealed=3;playCross();}};q.onclick=action;q.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action();crossGraphic.querySelector('.cross-question')?.focus();}};}
+}
+function playCross(){if(crossRunning||crossDone||crossRevealed<3)return;crossRunning=true;if(matchMedia('(prefers-reduced-motion: reduce)').matches){crossRunning=false;crossDone=true;drawCross(1);return;}let start=null;const tick=now=>{if(start===null)start=now;const t=Math.min(1,(now-start)/3900);if(t===1){crossRunning=false;crossDone=true;}drawCross(t);if(t<1)crossRaf=requestAnimationFrame(tick);};crossRaf=requestAnimationFrame(tick);}
+$('crossClose').onclick=dismissCross;
+$('solution').addEventListener('click',e=>{const b=e.target.closest('.cross-trigger');if(b)crossOpen(Number(b.dataset.x));});
+let raf=0;
+function render(){cancelAnimationFrame(raf);crossClose();const s=get(),q=s.q; $('qnum').textContent='Question '+q;$('title').textContent=qtext[q].title;$('prompt').textContent=qtext[q].prompt;$('content').className='content '+s.type;
+ const dynamic=s.type==='method'||s.type==='general';const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const duration=s.type==='method'?[0,1050,1200,1550,1900,350,1300,2800][st]:s.type==='general'?[0,600,1600,1200,2400][st]:0;
+ const run=dynamic&&animate&&st>0&&!reduced;
+ let sol=s.part?`<div class="part">${s.part}</div>`:'';
+ sol+=s.steps.slice(0,st).map((v,i)=>s.type==='method'&&i===3&&st>=5?`<div class="step">${L('Hauteur supplémentaire')}</div>`:v?`<div class="step ${animate&&i===st-1?'newstep':''}" ${run&&i===st-1?`style="--reveal:${dynamic?Math.round(duration*.80):0}ms"`:''}>${v}</div>`:'').join('');if(s.type==='method'&&st===0)sol+=`<div class="question-focus">Quelle hauteur à cet endroit ?</div>`; $('solution').innerHTML=sol;
+ const fig=$('figure');
+ if(dynamic){const draw=t=>{fig.innerHTML=s.type==='method'?methodFig(s.p,t):generalFig(t)};if(run){draw(0);let start=null;const tick=now=>{if(start===null)start=now;let t=Math.min(1,(now-start)/duration);draw(t);if(t<1)raf=requestAnimationFrame(tick)};raf=requestAnimationFrame(tick);}else draw(1);}
+ else fig.innerHTML=s.type==='width'?q1():s.type==='pos'?positionFig(s.p):s.type==='possum'?posSum():s.type==='slope'?slopeFig():finalFig();
+ $('prev').disabled=idx===0&&st===0;$('next').disabled=idx===slides.length-1&&st===s.steps.length;$('status').textContent=`Question ${q}, étape ${st} sur ${s.steps.length}`;
+}
+function next(){if(!crossModal.hidden){if(crossDone)dismissCross();else if(!crossRunning&&crossRevealed===0){crossRevealed=1;drawCross(0);}else if(!crossRunning&&crossRevealed===1){crossRevealed=2;drawCross(0);}else if(!crossRunning&&crossRevealed>=2){crossRevealed=3;playCross();}return;}if(get().type==='method'&&get().p.intro&&st===4){crossOpen(get().p.x);return;}if(st<get().steps.length){st++;animate=true;render()}else if(idx<slides.length-1){idx++;st=0;animate=true;render()}}
+function prev(){if(!crossModal.hidden){dismissCross();return;}if(st>0){st--;animate=false;render()}else if(idx>0){idx--;st=get().steps.length;animate=false;render()}}
+$('next').onclick=next;$('prev').onclick=prev;
+function resize(){document.documentElement.style.setProperty('--scale',Math.min(innerWidth/1440,innerHeight/810))}window.addEventListener('resize',resize);resize();render();
+</script></body></html>
